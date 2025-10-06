@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú y Pago Online</title>
+    <link rel="stylesheet" href="cliente_pedido.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header>
+        <h1>Menú Digital & Pago Express</h1>
+        <select id="selector-mesa" onchange="seleccionarMesa()">
+            <option value="">Elige tu Mesa</option>
+            </select>
+    </header>
+
+    <main>
+        <section id="menu-items">
+            <h2>Nuestros Platos</h2>
+            <div class="item" data-id="1" data-precio="12.50">
+                <h3>Lomo Saltado</h3>
+                <p>Clásico peruano con papas y arroz.</p>
+                <button onclick="agregarAlCarrito(1, 'Lomo Saltado', 12.50)">Añadir S/12.50</button>
+            </div>
+            <div class="item" data-id="2" data-precio="8.00">
+                <h3>Causa Rellena</h3>
+                <p>Suave y refrescante con pollo.</p>
+                <button onclick="agregarAlCarrito(2, 'Causa Rellena', 8.00)">Añadir S/8.00</button>
+            </div>
+        </section>
+
+        <aside id="carrito-pago">
+            <h2>🛒 Mi Pedido</h2>
+            <ul id="lista-carrito"></ul>
+            <div class="totales">
+                <p>Subtotal: S/<span id="subtotal-carrito">0.00</span></p>
+                <p>Impuestos (18%): S/<span id="impuestos-carrito">0.00</span></p>
+            </div>
+            <div class="total-final">
+                <strong>TOTAL: S/<span id="total-carrito">0.00</span></strong>
+            </div>
+
+            <button id="btn-enviar" onclick="enviarPedido()" disabled>Enviar Pedido a Cocina</button>
+            
+            <div id="opciones-pago-div" style="display:none;">
+                <h4>Pagar Online:</h4>
+                <button class="pay-option yape" onclick="procesarPago('Yape')">Pagar con Yape</button>
+                <button class="pay-option tarjeta" onclick="procesarPago('Tarjeta')">Pagar con Tarjeta</button>
+                <button class="pay-option qr" onclick="procesarPago('QR')">Pagar con QR</button>
+            </div>
+            
+            <button id="btn-factura-cliente" style="display:none;" onclick="simularFacturaCliente()">
+                Ver Factura/Boleta PDF
+            </button>
+        </aside>
+    </main>
+
+    <script src="cliente_pedido.js"></script>
+</body>
+</html>

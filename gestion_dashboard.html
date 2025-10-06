@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard de Mesas y Pedidos | Restaurante</title>
+    <link rel="stylesheet" href="gestion_dashboard.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header>
+        <h1>🍽️ Gestión Central | 30 Mesas en Tiempo Real</h1>
+    </header>
+
+    <main>
+        <section id="mesa-grid-container">
+            </section>
+    </main>
+    
+    <div id="detalle-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="cerrarModal()">&times;</span>
+            <h2 id="modal-titulo">Detalle de Mesa</h2>
+            <p>Estado: <span id="modal-estado"></span></p>
+            <p>Pago: <strong id="modal-pago-estado">PENDIENTE</strong></p>
+
+            <h3>Pedido:</h3>
+            <ul id="modal-pedido-lista"></ul>
+            <p>Total: S/<strong id="modal-total">0.00</strong></p>
+
+            <div class="modal-acciones">
+                <button class="btn-secondary" id="btn-facturar" onclick="imprimirYFacturar()" disabled>
+                    Generar Factura/Boleta e Imprimir PDF
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="gestion_dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+body { font-family: 'Arial', sans-serif; background-color: #f0f2f5; margin: 0; }
+header { background-color: #A52A2A; color: white; padding: 20px; text-align: center; }
+header select { padding: 8px; border-radius: 5px; margin-top: 10px; }
+main { display: flex; max-width: 1200px; margin: 20px auto; gap: 30px; }
+#menu-items { flex: 2; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+#carrito-pago { flex: 1; background: #fffaf0; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+
+.item { border-bottom: 1px solid #eee; padding: 15px 0; display: flex; justify-content: space-between; align-items: center; }
+
+/* Carrito y totales */
+#lista-carrito { list-style: none; padding: 0; margin: 20px 0; }
+#lista-carrito li { padding: 5px 0; border-bottom: 1px dotted #ccc; }
+.totales p { margin: 5px 0; text-align: right; font-size: 0.9em; }
+.total-final { border-top: 2px solid #A52A2A; padding-top: 10px; font-size: 1.2em; text-align: right; font-weight: bold;}
+
+/* Botones de acción */
+button { background-color: #28a745; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer; transition: background-color 0.3s; margin-left: 10px; }
+#btn-enviar { width: 100%; margin: 15px 0 0 0; padding: 12px; font-size: 1.1em; }
+#btn-enviar:disabled { background-color: #ccc; cursor: not-allowed; }
+
+/* Opciones de Pago */
+#opciones-pago-div { border-top: 1px solid #ddd; padding-top: 15px; margin-top: 15px; text-align: center; }
+.pay-option { width: 100%; margin: 5px 0; padding: 10px; font-weight: bold; }
+.yape { background-color: #38a169; }
+.tarjeta { background-color: #007bff; }
+.qr { background-color: #ff9900; } 
+#btn-factura-cliente { background-color: #6f42c1; width: 100%; margin-top: 10px; }
